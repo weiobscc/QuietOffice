@@ -1,0 +1,11 @@
+function(qo_add_unit_test name)
+    add_executable(${name} unit/${name}.cpp)
+    target_include_directories(${name} PRIVATE unit)
+    target_link_libraries(${name} PRIVATE Qt6::Test ${ARGN})
+    add_test(NAME ${name} COMMAND ${name})
+endfunction()
+
+qo_add_unit_test(test_core qo_core)
+qo_add_unit_test(test_xml_scanner qo_ooxml)
+qo_add_unit_test(test_ooxml_package qo_ooxml)
+qo_add_unit_test(test_docx_poc qo_writer_core)
