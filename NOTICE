@@ -1,0 +1,9 @@
+QuietOffice
+Copyright 2026 QuietOffice contributors
+
+This product is licensed under the Apache License, Version 2.0.
+See the LICENSE file for the full license text.
+
+Third-party dependencies (including Qt and minizip-ng) are not bundled in
+this repository and remain under their respective licenses. See
+third_party/README.md for details.

@@ -1,6 +1,10 @@
 # QuietOffice
 
-QuietOffice 是一个纯净、轻量、离线优先、无广告的开源桌面办公套件。项目规划与架构决策见：
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
+QuietOffice 是一个纯净、轻量、离线优先、无广告的开源桌面办公套件。仓库地址：<https://github.com/weiobscc/QuietOffice>。
+
+项目规划与架构决策见：
 
 - [QuietOffice_Open_Source_Project_Plan_v1.1.md](QuietOffice_Open_Source_Project_Plan_v1.1.md)
 - [QuietOffice_Open_Source_Project_Plan_v1.0.md](QuietOffice_Open_Source_Project_Plan_v1.0.md)（历史版本）
@@ -99,3 +103,10 @@ tests/
 1. 用 30 份左右真实 DOCX 跑 `inspect` / `replace`，覆盖书签、批注、域、修订、内容控件、表格和未知扩展。
 2. 用 Microsoft Word、WPS 打开 `replace` 输出，确认文件可读且未修改内容保持原样。
 3. 通过 POC 后，再按 v1.1 接入 `QTextDocument` 编辑模型、块级只读渲染、`FileStore` 恢复快照与安全限制。
+
+## 许可证与归属
+
+- QuietOffice 源代码采用 [Apache License 2.0](LICENSE) 授权。
+- 版权与第三方依赖归属声明见 [NOTICE](NOTICE)；当前 POC 的依赖说明见 [third_party/README.md](third_party/README.md)。
+- Qt 采用 LGPLv3 / 商业许可（当前动态链接）；minizip-ng 4.2.2 与 zlib-ng 采用 zlib License，均由构建系统在配置阶段拉取，不随本仓库分发。
+- 正式发布前需补齐 `THIRD_PARTY_LICENSES.md`，并按规划 v1.1 的 ADR-0005 核对 Qt LGPLv3 分发义务。
